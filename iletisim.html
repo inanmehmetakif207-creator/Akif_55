@@ -1,22 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style/style1.css">
-
+    <title>İletişim | Öz İnanlar Tarım</title>
+    <link rel="stylesheet" href="style/style.css">
 </head>
-
 <body>
-    <h1>İLETİŞİM</h1>
-    
+<header>
+    <h1>ÖZ İNANLAR TARIM</h1>
+    <p>Ziraat, ilaç ve gübre danışmanlığı</p>
+</header>
+<nav>
     <ul>
-        <li><a href="index.html">ANASAYFA</a></li>
-        <li><a class="active" href="iletisim.html">İLETİŞİM</a></li>
-        <li><a href="hakkimizda.html">HAKKIMIZDA</a></li>
-        <li><a href="login.html">GİRİŞ YAP</a></li>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="urunler.html">Ürünlerimiz</a></li>
+        <li><a href="ilaclar.html">Ziraat İlaçları</a></li>
+        <li><a href="gubre.html">Gübre ve Toprak</a></li>
+        <li><a href="takvim.html">Tarım Takvimi</a></li>
+        <li><a class="active" href="iletisim.html">İletişim</a></li>
     </ul>
-    
+</nav>
+<main>
+    <h2>Hakkımızda</h2>
+    <p>Öz İnanlar Tarım, çiftçilerin doğru ürüne, doğru ilaca ve doğru gübreye ulaşmasını kolaylaştırmak amacıyla kurulmuş bir tarım danışmanlık sayfasıdır. Hedef kitlemiz çiftçiler ve tarıma ilgi duyan herkestir.</p>
+
+    <h2>İletişim Bilgileri</h2>
+    <ul>
+        <li><strong>Adres:</strong> Örnek Mahallesi, Tarım Sokak No: 1</li>
+        <li><strong>Telefon:</strong> 0000 000 00 00</li>
+        <li><strong>E-posta:</strong> ornek@ozinanlartarim.com</li>
+    </ul>
+
+    <h2>Bize Yazın</h2>
+    <form action="iletisim.html" method="get">
+        <label for="ad">Adınız Soyadınız</label>
+        <input type="text" id="ad" name="ad">
+
+        <label for="konu">Konu</label>
+        <select id="konu" name="konu">
+            <option>Ürün bilgisi</option>
+            <option>Ziraat ilacı</option>
+            <option>Gübre ve toprak</option>
+        </select>
+
+        <label for="mesaj">Mesajınız</label>
+        <textarea id="mesaj" name="mesaj" rows="5"></textarea>
+
+        <input type="submit" value="Gönder">
+    </form>
+</main>
+<footer>
+    <p>&copy; 2026 Öz İnanlar Tarım</p>
+</footer>
 </body>
 </html>
